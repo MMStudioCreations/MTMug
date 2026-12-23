@@ -1,296 +1,33 @@
-<!-- deploy ping -->
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>MT Mug | Coffee &amp; Culture</title>
-  <meta name="description" content="MT Mug &mdash; Coffee &amp; Culture. Premium coffee for the borough grind. Shop five borough blends, bundles, brewing kits and merch." />
-
-  <!-- Favicons (use your MT-Man-Logo exports in /assets/) -->
-  <link rel="icon" href="assets/favicon.ico" sizes="any">
-  <link rel="icon" type="image/png" href="assets/favicon-32.png">
-  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-
-  <link rel="preload" as="image" href="assets/images/Hero-Coffee.png" />
-  <link rel="stylesheet" href="assets/css/style.css" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Five boroughs. One mug. | MT Mug Coffee</title>
+<meta name="description" content="Explore five NYC-inspired coffee blends and the daily ritual behind MT Mug.">
+<link rel="icon" href="assets/favicon.ico">
+<link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-
-  <!-- Skip link for accessibility -->
-  <a class="skip-link" href="#main">Skip to content</a>
-
-  <!-- Trust Bar -->
-  <div class="trust-bar" role="region" aria-label="Trust bar">
-    <div class="container trust-bar-inner">
-      <ul class="trust-list">
-        <li><span class="dot" aria-hidden="true"></span>Free shipping over $35</li>
-        <li><span class="dot" aria-hidden="true"></span>Small-batch mindset</li>
-      </ul>
-    </div>
-  </div>
-
-  <!-- Site Header -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="index.html" aria-label="MT Mug Home">
-        <!-- Optional: swap to logo image later -->
-        <!-- <img src="assets/images/MT-Mug-Logo.png" alt="MT Mug" class="brand-logo" /> -->
-        <span class="brand-mark">MT</span>
-        <span class="brand-name">Mug</span>
-      </a>
-
-      <nav class="nav" aria-label="Primary navigation">
-        <a class="nav-link active" href="index.html" aria-current="page">Home</a>
-        <a class="nav-link" href="about.html">About</a>
-        <a class="nav-link" href="shop.html">Shop</a>
-        <a class="nav-link" href="culture.html">Culture</a>
-        <a class="nav-link" href="contact.html">Contact</a>
-      </nav>
-
-      <div class="header-actions" aria-label="Header actions">
-        <a class="btn btn-primary" href="shop.html">Shop Coffee</a>
-        <a class="btn btn-secondary" href="index.html#shop-your-way">Borough Bundles</a>
-      </div>
-    </div>
-  </header>
-
-  <!-- Main -->
-  <main id="main">
-
-    <!-- Hero -->
-    <section class="hero hero--light" aria-label="MT Mug hero">
-      <div class="container hero-inner">
-
-        <div class="hero-copy">
-          <p class="eyebrow">Coffee is ritual.</p>
-          <h1>MT Mug &mdash; Coffee &amp; Culture</h1>
-          <p class="lead">
-            Premium coffee built for the borough grind &mdash; early mornings, late nights, and everything in between.
-          </p>
-
-          <div class="actions">
-            <a class="btn" href="shop.html">Shop Coffee</a>
-            <a class="btn btn-ghost" href="about.html">Our Story</a>
-            <a class="btn btn-ghost" href="#boroughs">Shop by Borough</a>
-          </div>
-
-          <ul class="trust-row" aria-label="Quick trust highlights">
-            <li><span class="trust-icon" aria-hidden="true">&#10003;</span>Roasted to order</li>
-            <li><span class="trust-icon" aria-hidden="true">&#10003;</span>Free shipping $35+</li>
-            <li><span class="trust-icon" aria-hidden="true">&#10003;</span>Limited drops</li>
-          </ul>
-        </div>
-
-        <div class="hero-media" aria-label="Coffee lifestyle image">
-          <img
-            src="assets/images/Hero-Coffee.png"
-            alt="MT Mug coffee scene"
-            width="1536"
-            height="1024"
-            loading="eager"
-            decoding="async"
-            fetchpriority="high"
-          />
-        </div>
-
-      </div>
-    </section>
-
-    <!-- Shop Paths -->
-    <section class="section section-paths" id="shop-your-way" aria-label="Shop categories">
-      <div class="container">
-        <div class="section-head">
-          <h2 class="section-title">Shop your way.</h2>
-          <p class="section-subtitle">Find your daily blend, stock up, or lock in your routine.</p>
-        </div>
-
-        <div class="grid-4">
-          <a class="card card-link card-media" href="shop.html" aria-label="Shop all coffee">
-            <img src="assets/images/5-Borough-Coffee.png" alt="MT Mug five borough coffee lineup" width="1536" height="1024" loading="lazy" decoding="async" />
-            <h3>Shop All</h3>
-            <p class="muted">Explore the full lineup.</p>
-            <span class="text-link">Browse &rarr;</span>
-          </a>
-
-          <a class="card card-link card-media" href="shop.html#bundles" aria-label="Shop bundles">
-            <img src="assets/images/3-Borough-Bundle.png" alt="MT Mug bundle" width="1536" height="1024" loading="lazy" decoding="async" />
-            <h3>Borough Bundles</h3>
-            <p class="muted">Save when you stock up.</p>
-            <span class="text-link">Shop bundles &rarr;</span>
-          </a>
-
-          <a class="card card-link card-media" href="culture.html" aria-label="Office ritual">
-            <img src="assets/images/Coffee-At-Work.png" alt="Coffee at work" width="1536" height="1024" loading="lazy" decoding="async" />
-            <h3>Office Ritual</h3>
-            <p class="muted">Built for the daily grind.</p>
-            <span class="text-link">See the vibe &rarr;</span>
-          </a>
-
-          <a class="card card-link card-media" href="culture.html#brewing" aria-label="Brewing guides">
-            <img src="assets/images/Brew-Action.png" alt="Brewing coffee" width="1536" height="1024" loading="lazy" decoding="async" />
-            <h3>Brewing</h3>
-            <p class="muted">Guides + methods that fit your setup.</p>
-            <span class="text-link">Learn &rarr;</span>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- Best Sellers -->
-    <section class="section section-best-sellers" aria-label="Best sellers">
-      <div class="container">
-        <div class="section-head">
-          <h2 class="section-title">Best Sellers</h2>
-          <p class="section-subtitle">Fan favorites for the daily pour.</p>
-        </div>
-
-        <div id="best-sellers-grid" class="grid-4" data-best-sellers></div>
-        <noscript>
-          <p class="muted">Best sellers load with JavaScript. Enable it to see current picks.</p>
-        </noscript>
-      </div>
-    </section>
-
-    <!-- Featured -->
-    <section class="section section-featured" aria-label="Featured product">
-      <div class="container featured-inner">
-        <div class="featured-copy">
-          <p class="tag">Featured</p>
-          <h2>Start with the Boroughs</h2>
-          <p class="muted">Five blends. Five vibes. Pick your borough and lock in your daily cup.</p>
-          <div class="actions">
-            <a class="btn" href="shop.html">Shop All Boroughs</a>
-            <a class="btn btn-ghost" href="#boroughs">Shop by borough</a>
-          </div>
-        </div>
-
-        <div class="featured-media">
-          <img
-            src="assets/images/5-Borough-Coffee.png"
-            alt="MT Mug five borough coffee lineup"
-            width="1536"
-            height="1024"
-            loading="lazy"
-            decoding="async"
-          />
-        </div>
-      </div>
-    </section>
-
-    <!-- Shop by Borough -->
-    <section id="boroughs" class="section" aria-label="Shop by Borough">
-      <div class="container">
-        <div class="section-head">
-          <h2 class="section-title">Shop by Borough</h2>
-          <p class="section-subtitle">Tap a borough to shop that blend.</p>
-        </div>
-
-        <div class="borough-grid">
-          <a class="card card-link borough-card" href="products/bronx.html" aria-label="Shop The Bronx blend">
-            <img src="assets/images/Bronx-Bag.png" alt="The Bronx blend bag" width="1024" height="1536" loading="lazy" decoding="async" />
-            <h3>The Bronx</h3>
-            <p class="muted">Light roast. Bright and smooth.</p>
-          </a>
-
-          <a class="card card-link borough-card" href="products/manhattan.html" aria-label="Shop Manhattan blend">
-            <img src="assets/images/Manhattan-Bag.png" alt="Manhattan blend bag" width="1024" height="1536" loading="lazy" decoding="async" />
-            <h3>Manhattan</h3>
-            <p class="muted">Medium roast. Balanced body.</p>
-          </a>
-
-          <a class="card card-link borough-card" href="products/queens.html" aria-label="Shop Queens blend">
-            <img src="assets/images/Queens-Bag.png" alt="Queens blend bag" width="1024" height="1536" loading="lazy" decoding="async" />
-            <h3>Queens</h3>
-            <p class="muted">Light roast. Crisp finish.</p>
-          </a>
-
-          <a class="card card-link borough-card" href="products/brooklyn.html" aria-label="Shop Brooklyn blend">
-            <img src="assets/images/Brooklyn-Bag.png" alt="Brooklyn blend bag" width="1024" height="1536" loading="lazy" decoding="async" />
-            <h3>Brooklyn</h3>
-            <p class="muted">Medium roast. Classic and warm.</p>
-          </a>
-
-          <a class="card card-link borough-card" href="products/staten-island.html" aria-label="Shop Staten Island blend">
-            <img src="assets/images/Staten-Island-Bag.png" alt="Staten Island blend bag" width="1024" height="1536" loading="lazy" decoding="async" />
-            <h3>Staten Island</h3>
-            <p class="muted">Dark roast. Bold finish.</p>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- Value Props -->
-    <section class="section" aria-label="Value propositions">
-      <div class="container">
-        <h2 class="section-title">Built on craft.</h2>
-        <p class="section-subtitle">Simple, premium, and consistent &mdash; every bag.</p>
-
-        <div class="grid-3">
-          <article class="card">
-            <h3>Quality First</h3>
-            <p>Small-batch mindset with a premium finish.</p>
-          </article>
-          <article class="card">
-            <h3>Culture Driven</h3>
-            <p>Brand storytelling rooted in real life, not hype.</p>
-          </article>
-          <article class="card">
-            <h3>Made for Routine</h3>
-            <p>Daily coffee that feels like a reset button.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Routine CTA -->
-    <section class="section section-routine" aria-label="Subscription">
-      <div class="container cta-inner routine-cta">
-        <div>
-          <h2>Lock in your routine.</h2>
-          <p class="muted">Set your default bag and keep the cupboard stocked.</p>
-          <p class="muted">Pause or skip anytime.</p>
-        </div>
-        <div class="cta-actions">
-          <a class="btn" href="shop.html#bundles">Shop Borough Bundles</a>
-          <a class="btn btn-ghost" href="#get-the-drops">Get the drops</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- CTA -->
-    <section id="get-the-drops" class="section section-cta section-cta--beans" aria-label="Email signup">
-      <div class="container cta-inner">
-        <div>
-          <h2>Get the drops.</h2>
-          <p class="muted">New blends, limited releases, and merch announcements.</p>
-        </div>
-        <form class="cta-form" onsubmit="return false;">
-          <label class="sr-only" for="email">Email</label>
-          <input id="email" name="email" type="email" placeholder="you@email.com" autocomplete="email" required aria-describedby="email-helper email-offer" />
-          <button class="btn" type="submit" id="subscribeBtn">Subscribe</button>
-          <p class="form-helper form-offer" id="email-offer">Get 10% off your first order.</p>
-        </form>
-      </div>
-    </section>
-
-  </main>
-
-  <!-- Footer -->
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <p class="muted">&copy; <span id="year"></span> MT Mug Coffee Co.</p>
-      <div class="footer-links">
-        <a href="contact.html" class="text-link">Contact</a>
-        <a href="#" class="text-link">Instagram</a>
-      </div>
-    </div>
-  </footer>
-
-  <!-- Scripts -->
-  <script>
-    document.getElementById("year").textContent = new Date().getFullYear();
-  </script>
-  <script src="assets/js/best-sellers.js" defer></script>
-</body>
-</html>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="masthead"><span>NEW YORK CITY</span><span>FIVE BOROUGHS · ONE DAILY RITUAL</span><span>COFFEE &amp; CULTURE</span></div>
+<header class="site-header"><div class="wrap header-inner">
+<a class="brand" href="index.html" aria-label="MT Mug Coffee home"><img class="" src="assets/images/MT-Mug-Logo.webp" alt="MT Mug Coffee" width="335" height="230" loading="eager" decoding="async" fetchpriority="high"></a>
+<nav aria-label="Primary navigation"><a href="index.html" aria-current="page">Home</a><a href="shop.html">Shop</a><a href="about.html">About</a><a href="culture.html">Culture</a><a href="contact.html">Contact</a></nav><a class="btn" href="shop.html">Find your blend</a>
+</div></header>
+<main id="main">
+<section class="section hero"><div class="wrap hero-grid">
+<div class="hero-copy"><p class="eyebrow">COFFEE &amp; CULTURE · NYC</p><h1>Five boroughs.<br>One <em>mug.</em></h1><p class="lead">Coffee for the morning grind, the late-night build, and every moment in between. Find the roast that feels like your New York.</p><div class="actions"><a class="btn" href="shop.html#boroughs">Explore the blends</a><a class="btn btn-outline" href="about.html">Our story</a></div><p class="micro">Order by inquiry. We’ll confirm pricing, availability and delivery options.</p></div>
+<div class="hero-image"><img class="" src="assets/images/Hero-Coffee.webp" alt="MT Mug borough coffee bags beside a fresh morning cup" width="1440" height="960" loading="eager" decoding="async" fetchpriority="high"><span class="photo-caption">New York, brewed your way.</span></div></div></section>
+<section class="strip"><div class="wrap strip-inner"><span>01 / THE BRONX</span><span>02 / MANHATTAN</span><span>03 / QUEENS</span><span>04 / BROOKLYN</span><span>05 / STATEN ISLAND</span></div></section>
+<section id="boroughs" class="section"><div class="wrap"><div class="section-heading"><p class="eyebrow">The Borough Collection</p><h2>Pick your borough.</h2><p class="lead">Five neighborhood-inspired blends, from a bright light roast to a bold dark roast.</p></div><div class="blend-grid"><a class="blend-card" id="bronx" href="products/bronx.html"><div class="blend-photo"><img class="" src="assets/images/Bronx-Bag.webp" alt="The Bronx coffee bag" width="960" height="1440" loading="lazy" decoding="async"></div><div class="card-copy"><span class="roast">Light roast</span><h3>The Bronx</h3><p>Bright, smooth</p><span class="arrow">Explore blend <span aria-hidden="true">↗</span></span></div></a><a class="blend-card" id="manhattan" href="products/manhattan.html"><div class="blend-photo"><img class="" src="assets/images/Manhattan-Bag.webp" alt="Manhattan coffee bag" width="960" height="1440" loading="lazy" decoding="async"></div><div class="card-copy"><span class="roast">Medium roast</span><h3>Manhattan</h3><p>Balanced, clean</p><span class="arrow">Explore blend <span aria-hidden="true">↗</span></span></div></a><a class="blend-card" id="queens" href="products/queens.html"><div class="blend-photo"><img class="" src="assets/images/Queens-Bag.webp" alt="Queens coffee bag" width="960" height="1440" loading="lazy" decoding="async"></div><div class="card-copy"><span class="roast">Light roast</span><h3>Queens</h3><p>Smooth, crisp</p><span class="arrow">Explore blend <span aria-hidden="true">↗</span></span></div></a><a class="blend-card" id="brooklyn" href="products/brooklyn.html"><div class="blend-photo"><img class="" src="assets/images/Brooklyn-Bag.webp" alt="Brooklyn coffee bag" width="960" height="1440" loading="lazy" decoding="async"></div><div class="card-copy"><span class="roast">Medium roast</span><h3>Brooklyn</h3><p>Comforting, warm</p><span class="arrow">Explore blend <span aria-hidden="true">↗</span></span></div></a><a class="blend-card" id="statenisland" href="products/staten-island.html"><div class="blend-photo"><img class="" src="assets/images/Staten-Island-Bag.webp" alt="Staten Island coffee bag" width="960" height="1440" loading="lazy" decoding="async"></div><div class="card-copy"><span class="roast">Dark roast</span><h3>Staten Island</h3><p>Bold, deep</p><span class="arrow">Explore blend <span aria-hidden="true">↗</span></span></div></a></div></div></section>
+<section id="shop-your-way" class="section"><div class="wrap"><div class="section-heading"><p class="eyebrow">Make it a routine</p><h2>Your coffee, your way.</h2></div><div class="grid3"><article class="tile"><img class="" src="assets/images/3-Borough-Bundle.webp" alt="Three MT Mug coffee bags" width="1440" height="960" loading="lazy" decoding="async"><div class="card-copy"><h3>Borough bundles</h3><p>Mix three favorites or explore all five.</p><a class="btn btn-outline" href="shop.html#bundles">Explore bundles</a></div></article><article class="tile"><img class="" src="assets/images/Coffee-At-Work.webp" alt="Coffee at a work desk" width="1440" height="960" loading="lazy" decoding="async"><div class="card-copy"><h3>For the office</h3><p>Bring the daily ritual to your team.</p><a class="btn btn-outline" href="shop.html#wholesale">Wholesale inquiries</a></div></article><article class="tile"><img class="" src="assets/images/Brew-Action.webp" alt="Coffee being brewed" width="1440" height="960" loading="lazy" decoding="async"><div class="card-copy"><h3>Brew better</h3><p>Simple methods for your setup.</p><a class="btn btn-outline" href="culture.html#brewing">Brewing guides</a></div></article></div></div></section>
+<section class="section"><div class="wrap feature reverse"><div class="feature-image"><img class="" src="assets/images/Borough-Map.webp" alt="Map of the five New York City boroughs" width="1024" height="1024" loading="lazy" decoding="async"></div><div class="feature-copy"><p class="eyebrow">Our story</p><h2>Made for the city that moves.</h2><p class="lead">MT Mug is built around a simple idea: a good cup is a moment of your own, wherever the day takes you.</p><a class="btn" href="about.html">Meet MT Mug</a></div></div></section>
+<div id="get-the-drops"><section class="section"><div class="wrap cta"><div><p class="eyebrow">Stay in the loop</p><h2>Good things take a little brewing.</h2><p>Ask about new blends, releases or getting coffee for your team.</p></div><a class="btn" href="contact.html?product=Updates">Ask about updates</a></div></section></div></main>
+<footer class="site-footer"><div class="wrap footer-grid">
+<div><a href="index.html" aria-label="MT Mug Coffee home"><img class="footer-logo" src="assets/images/MT-Mug-Logo.webp" alt="MT Mug Coffee" width="335" height="230" loading="lazy" decoding="async"></a><p>Five boroughs. One mug.<br>New York coffee culture.</p></div>
+<div><h2>Explore</h2><a href="shop.html#boroughs">Borough blends</a><a href="shop.html#bundles">Bundles</a><a href="culture.html#brewing">Brewing guides</a></div>
+<div><h2>Get in touch</h2><a href="contact.html">Order inquiry</a><a href="contact.html?product=Wholesale">Wholesale</a><a href="mailto:hello@mtmug.com">hello@mtmug.com</a></div>
+</div><div class="wrap footer-bottom"><span>© <span data-year>2026</span> MT Mug Coffee</span><span>Orders by inquiry · <a href="contact.html#ordering">How ordering works</a></span></div></footer>
+<script src="assets/js/site.js" defer></script>
+</body></html>
